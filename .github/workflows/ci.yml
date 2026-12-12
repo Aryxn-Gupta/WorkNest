@@ -33,7 +33,7 @@ jobs:
           ruff check app tests
           ruff format --check app tests
       - name: Run Pytest suite
-        run: pytest
+        run: python -m pytest
 
   frontend:
     runs-on: ubuntu-latest
